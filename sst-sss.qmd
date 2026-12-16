@@ -1,0 +1,41 @@
+---
+title: "SST–SSS Perspective"
+---
+
+Sea surface temperature (SST) describes the ocean’s thermal state. Sea surface salinity (SSS) reveals how freshwater is distributed and redistributed.
+
+Using averages over 2°S–2°N, we track two eastern boundaries in the Pacific. The 28.5°C SST isotherm marks the eastern edge of the principal equatorial warm region. The 34.8-pss SSS isohaline marks the eastern edge of the western Pacific fresh pool. These boundaries track different physical properties and cannot be used interchangeably to measure ENSO intensity. The figures support scientific comparison and do not provide an operational ENSO classification.
+
+## El Niño intensity in historical context
+
+NOAA CPC ERSSTv6 observations allow us to compare selected ENSO events since the 1980s. The plotted observations for 2026–27 extend through October 2026.
+
+![From top to bottom, the panels show absolute Niño-3.4 SST, its anomaly relative to 1991–2020, and monthly Niño-3.4 relative to tropical ocean SST.](assets/figures/latest/enso_intensity_comparison_en_latest.png?v={{< var asset_version >}}){fig-alt="Three panels compare seasonal changes in Niño-3.4 temperature, temperature anomaly and monthly relative temperature across selected events."}
+
+[View full-resolution image](assets/figures/latest/enso_intensity_comparison_en_latest.png?v={{< var asset_version >}})
+
+## Where the SST and SSS boundaries lie
+
+The maps show the geographical distribution of temperature and salinity on the nominal observation date of 1 October 2026. The markers locate the tracked eastern boundaries within the 2°S–2°N equatorial averaging band.
+
+![Tropical Pacific SST and SSS on 1 October 2026, with the 28.5°C isotherm and the 34.8-pss isohaline.](assets/figures/latest/t28p5_s34p8_maps_total_iso_latest.png?v={{< var asset_version >}}){fig-alt="Paired Pacific maps show the temperature and salinity contours and the marked eastern edges of the warm region and fresh pool near the equator."}
+
+[View full-resolution image](assets/figures/latest/t28p5_s34p8_maps_total_iso_latest.png?v={{< var asset_version >}})
+
+## Historical evolution of the boundaries
+
+The Hovmöller diagrams show how equatorial SST and SSS vary with longitude and time. The SST field comes from the same C3S dataset used for the dashboard’s C3S Niño-3.4 comparison. SST and SSS come from different observational products, so matching nominal dates may represent different averaging intervals.
+
+![Equatorial SST and SSS from 15 January 2010 through 1 October 2026. White lines trace the eastern boundaries of the warm region and the fresh pool.](assets/figures/latest/t28p5_s34p8_hovmoller_latest.png?v={{< var asset_version >}}){fig-alt="Longitude–time diagrams show the 28.5°C and 34.8-pss boundary trajectories in white over the corresponding temperature and salinity fields."}
+
+[View full-resolution image](assets/figures/latest/t28p5_s34p8_hovmoller_latest.png?v={{< var asset_version >}})
+
+## Boundary trajectories across selected El Niño periods
+
+The trajectories show how far east or west each boundary moved during four selected El Niño periods. We use predefined seasonal windows to align the trajectories for comparison. The window dates alone do not establish when an event began or ended. The 2026–27 trajectories are incomplete and extend only through 1 October 2026, the latest available nominal observation date.
+
+Use the **longitude axes** to compare boundary locations directly. The upper distance axes use different reference longitudes.
+
+![SST and SSS boundary displacements during four selected El Niño periods (2009–10, 2015–16, 2023–24 and 2026–27). Shaded Monte Carlo envelopes show sensitivity within each tracking method. Their widths do not represent directly comparable, calibrated physical uncertainties.](assets/figures/latest/t28p5_s34p8_event_trajectories_latest.png?v={{< var asset_version >}}){fig-alt="Seasonally aligned curves compare the longitudes of the warm-region and fresh-pool boundaries across four selected El Niño periods, with shading around each trajectory."}
+
+[View full-resolution image](assets/figures/latest/t28p5_s34p8_event_trajectories_latest.png?v={{< var asset_version >}})

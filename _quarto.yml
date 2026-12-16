@@ -13,6 +13,8 @@ website:
     left:
       - text: "Dashboard"
         href: index.qmd
+      - text: "SST–SSS Perspective"
+        href: sst-sss.qmd
       - text: "Methods"
         href: methods.qmd
       - text: "Acronyms"

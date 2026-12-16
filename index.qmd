@@ -22,6 +22,8 @@ The displacement of the western Pacific fresh-pool edge provides an independent 
 This page is a scientific demonstrator. It shows how satellite sea surface salinity (SSS) can help monitor El Niño–Southern Oscillation (ENSO) from an independent ocean-salinity perspective.
 :::
 
+Explore complementary temperature and salinity views of ENSO in the [**SST–SSS Perspective**](sst-sss.qmd).
+
 ::: {.latest-box}
 **Latest situation**  
 The SSS-based indicator shows that the eastern edge of the western equatorial Pacific fresh pool continued its pronounced eastward displacement into October 2026. On 1 October, the tracked 34.8-pss isohaline reached 123.3°W, approximately 20° of longitude — or 2,200 km — farther east than its maximum observed position during the strong 2015–2016 El Niño.

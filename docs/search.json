@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "update-log.html",
-    "href": "update-log.html",
-    "title": "Update log",
-    "section": "",
-    "text": "This page records monthly updates of the SSS-based ENSO demonstrator."
-  },
-  {
-    "objectID": "update-log.html#planned-monthly-update-content",
-    "href": "update-log.html#planned-monthly-update-content",
-    "title": "Update log",
-    "section": "Planned monthly update content",
-    "text": "Planned monthly update content\nEach monthly update should record:\n\nlatest SSS month available;\nCCI+SSS product version;\nlatest SSS-index value;\nchange since previous month;\nupdated figures;\nupdated animation;\nany methodological change."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Dashboard: recent evolution",
     "section": "",
-    "text": "The displacement of the western Pacific fresh-pool edge provides an independent SSS-based view of El Niño/La Niña evolution."
+    "text": "The displacement of the western Pacific fresh-pool edge provides an independent SSS-based view of El Niño/La Niña evolution.\nExplore complementary temperature and salinity views of ENSO in the SST–SSS Perspective."
   },
   {
     "objectID": "index.html#watching-enso-through-sea-surface-salinity",
@@ -70,11 +56,18 @@
     "text": "Full-period Hovmöller view\n\n\n\nFull-period Hovmöller diagram of equatorial sea surface salinity and the tracked 34.8-pss isohaline."
   },
   {
-    "objectID": "acronyms.html",
-    "href": "acronyms.html",
-    "title": "Acronyms",
+    "objectID": "update-log.html",
+    "href": "update-log.html",
+    "title": "Update log",
     "section": "",
-    "text": "Acronym\nDefinition\n\n\n\n\nC3S\nCopernicus Climate Change Service\n\n\nCATDS\nCentre Aval de Traitement des Données SMOS\n\n\nCCI+SSS\nESA Climate Change Initiative Sea Surface Salinity project\n\n\nCDR\nClimate Data Record\n\n\nECMWF\nEuropean Centre for Medium-Range Weather Forecasts\n\n\nENSO\nEl Niño–Southern Oscillation\n\n\nESA\nEuropean Space Agency\n\n\nICDR\nInterim Climate Data Record\n\n\nMEI\nMultivariate ENSO Index\n\n\nNRT\nNear-real time\n\n\npss\nPractical Salinity Scale\n\n\nSMAP\nSoil Moisture Active Passive\n\n\nSMOS\nSoil Moisture and Ocean Salinity\n\n\nSSS\nSea Surface Salinity\n\n\nSST\nSea Surface Temperature"
+    "text": "This page records monthly updates of the SSS-based ENSO demonstrator."
+  },
+  {
+    "objectID": "update-log.html#planned-monthly-update-content",
+    "href": "update-log.html#planned-monthly-update-content",
+    "title": "Update log",
+    "section": "Planned monthly update content",
+    "text": "Planned monthly update content\nEach monthly update should record:\n\nlatest SSS month available;\nCCI+SSS product version;\nlatest SSS-index value;\nchange since previous month;\nupdated figures;\nupdated animation;\nany methodological change."
   },
   {
     "objectID": "methods.html",
@@ -117,5 +110,47 @@
     "title": "Methods",
     "section": "Uncertainty and limitations",
     "text": "Uncertainty and limitations\nUncertainty of the S34.8 position. The shaded ranges shown in the S34.8 time series are estimated using 1,000 Monte Carlo realizations, in which satellite salinity values are perturbed according to assumed random measurement errors. The displayed limits correspond to the 1st and 99th percentiles of the successfully identified isohaline positions. These ranges characterize the sensitivity of the indicator to salinity errors under the adopted tracking procedure. They do not account for all possible sources of uncertainty, particularly ambiguity between multiple 34.8 crossings, which can occur near the western Pacific islands during strong La Niña conditions.\nFor the recent CATDS-derived extension, the assumed error amplitudes are estimated from historical CCI salinity errors where suitable product error estimates are unavailable.\nSeveral methodological choices influence the index:\n\nthe salinity product version;\nthe selected latitude band;\nthe isohaline value;\nuncertainty in satellite retrievals;\ntreatment of near-real-time data;\ndefinition of thresholds.\n\nThe index should therefore be interpreted as a complementary indicator of ENSO-related salinity variability."
+  },
+  {
+    "objectID": "sst-sss.html",
+    "href": "sst-sss.html",
+    "title": "SST–SSS Perspective",
+    "section": "",
+    "text": "Sea surface temperature (SST) describes the ocean’s thermal state. Sea surface salinity (SSS) reveals how freshwater is distributed and redistributed.\nUsing averages over 2°S–2°N, we track two eastern boundaries in the Pacific. The 28.5°C SST isotherm marks the eastern edge of the principal equatorial warm region. The 34.8-pss SSS isohaline marks the eastern edge of the western Pacific fresh pool. These boundaries track different physical properties and cannot be used interchangeably to measure ENSO intensity. The figures support scientific comparison and do not provide an operational ENSO classification."
+  },
+  {
+    "objectID": "sst-sss.html#el-niño-intensity-in-historical-context",
+    "href": "sst-sss.html#el-niño-intensity-in-historical-context",
+    "title": "SST–SSS Perspective",
+    "section": "El Niño intensity in historical context",
+    "text": "El Niño intensity in historical context\nNOAA CPC ERSSTv6 observations allow us to compare selected ENSO events since the 1980s. The plotted observations for 2026–27 extend through October 2026.\n\n\n\nFrom top to bottom, the panels show absolute Niño-3.4 SST, its anomaly relative to 1991–2020, and monthly Niño-3.4 relative to tropical ocean SST.\n\n\nView full-resolution image"
+  },
+  {
+    "objectID": "sst-sss.html#where-the-sst-and-sss-boundaries-lie",
+    "href": "sst-sss.html#where-the-sst-and-sss-boundaries-lie",
+    "title": "SST–SSS Perspective",
+    "section": "Where the SST and SSS boundaries lie",
+    "text": "Where the SST and SSS boundaries lie\nThe maps show the geographical distribution of temperature and salinity on the nominal observation date of 1 October 2026. The markers locate the tracked eastern boundaries within the 2°S–2°N equatorial averaging band.\n\n\n\nTropical Pacific SST and SSS on 1 October 2026, with the 28.5°C isotherm and the 34.8-pss isohaline.\n\n\nView full-resolution image"
+  },
+  {
+    "objectID": "sst-sss.html#historical-evolution-of-the-boundaries",
+    "href": "sst-sss.html#historical-evolution-of-the-boundaries",
+    "title": "SST–SSS Perspective",
+    "section": "Historical evolution of the boundaries",
+    "text": "Historical evolution of the boundaries\nThe Hovmöller diagrams show how equatorial SST and SSS vary with longitude and time. The SST field comes from the same C3S dataset used for the dashboard’s C3S Niño-3.4 comparison. SST and SSS come from different observational products, so matching nominal dates may represent different averaging intervals.\n\n\n\nEquatorial SST and SSS from 15 January 2010 through 1 October 2026. White lines trace the eastern boundaries of the warm region and the fresh pool.\n\n\nView full-resolution image"
+  },
+  {
+    "objectID": "sst-sss.html#boundary-trajectories-across-selected-el-niño-periods",
+    "href": "sst-sss.html#boundary-trajectories-across-selected-el-niño-periods",
+    "title": "SST–SSS Perspective",
+    "section": "Boundary trajectories across selected El Niño periods",
+    "text": "Boundary trajectories across selected El Niño periods\nThe trajectories show how far east or west each boundary moved during four selected El Niño periods. We use predefined seasonal windows to align the trajectories for comparison. The window dates alone do not establish when an event began or ended. The 2026–27 trajectories are incomplete and extend only through 1 October 2026, the latest available nominal observation date.\nUse the longitude axes to compare boundary locations directly. The upper distance axes use different reference longitudes.\n\n\n\nSST and SSS boundary displacements during four selected El Niño periods (2009–10, 2015–16, 2023–24 and 2026–27). Shaded Monte Carlo envelopes show sensitivity within each tracking method. Their widths do not represent directly comparable, calibrated physical uncertainties.\n\n\nView full-resolution image"
+  },
+  {
+    "objectID": "acronyms.html",
+    "href": "acronyms.html",
+    "title": "Acronyms",
+    "section": "",
+    "text": "Acronym\nDefinition\n\n\n\n\nC3S\nCopernicus Climate Change Service\n\n\nCATDS\nCentre Aval de Traitement des Données SMOS\n\n\nCCI+SSS\nESA Climate Change Initiative Sea Surface Salinity project\n\n\nCDR\nClimate Data Record\n\n\nECMWF\nEuropean Centre for Medium-Range Weather Forecasts\n\n\nENSO\nEl Niño–Southern Oscillation\n\n\nESA\nEuropean Space Agency\n\n\nICDR\nInterim Climate Data Record\n\n\nMEI\nMultivariate ENSO Index\n\n\nNRT\nNear-real time\n\n\npss\nPractical Salinity Scale\n\n\nSMAP\nSoil Moisture Active Passive\n\n\nSMOS\nSoil Moisture and Ocean Salinity\n\n\nSSS\nSea Surface Salinity\n\n\nSST\nSea Surface Temperature"
   }
 ]
