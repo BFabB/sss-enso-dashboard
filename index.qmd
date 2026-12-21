@@ -26,14 +26,18 @@ Explore complementary temperature and salinity views of ENSO in the [**SST–SSS
 
 ::: {.latest-box}
 **Latest situation**  
-The SSS-based indicator shows that the eastern edge of the western equatorial Pacific fresh pool continued its pronounced eastward displacement into October 2026. On 1 October, the tracked 34.8-pss isohaline reached 123.3°W, approximately 20° of longitude — or 2,200 km — farther east than its maximum observed position during the strong 2015–2016 El Niño.
+The pronounced eastward displacement of S34.8 continued into November 2026. For the monthly observation window centred on 1 November, its estimated position reached approximately **110°W**, compared with 123.54°W on 1 October. This corresponds to a nominal eastward displacement of approximately 1,500 km in one month.
 
-The timing is also notable. This eastward extent was already reached in early October, whereas the maximum during the 2015–2016 event occurred in December 2015. The comparison highlights the unusual evolution of the salinity-defined fresh-pool boundary during the ongoing 2026–27 El Niño.
+**The latest position is considerably more uncertain than previous estimates.** An unambiguous crossing of the 34.8 isohaline through the equatorial band (2°S–2°N) could not be identified. The reported longitude corresponds to the median of a Monte Carlo-derived positional interval extending from approximately 117°W to 103°W. The November SSS map nevertheless shows the isohaline curving into the equatorial band near the estimated position.
 
-These observations describe the displacement of the S34.8 boundary; they do not, by themselves, establish the relative strength or eventual peak of the 2026–27 El Niño event.
+The apparent continued eastward displacement contrasts with the recent evolution of the 28.5°C SST isotherm, which has remained approximately stationary since October. The latest SSS maps also suggest that the western Pacific fresh pool has connected with the eastern tropical Pacific freshwater region, making the two regions difficult to distinguish. Under these conditions, a single S34.8 longitude may no longer represent the eastern boundary of an independently identifiable western Pacific fresh pool.
+
+This configuration is unusual compared with the earlier El Niño events examined in the satellite SSS record since 2010, including 2015–2016. **The latest S34.8 estimate should therefore be interpreted with particular caution.** Its apparent continued eastward displacement does not necessarily indicate further strengthening of El Niño, and the reliability of S34.8 as a boundary-tracking indicator under these conditions remains uncertain.
 
 ::: {.latest-meta}
-**Latest SSS data:** {{< var latest_sss_data >}}<br>
+**Nominal S34.8 date:** 1 November 2026<br>
+**SSS averaging window:** 15 October–15 November 2026<br>
+**Latest SSS data (month):** {{< var latest_sss_data >}}<br>
 **Page update:** {{< var page_update >}}
 :::
 :::
@@ -79,32 +83,32 @@ The salinity-based indicator is compared below with widely used ENSO indicators.
 
 ## MEI.v2
 
-MEI.v2 is the dedicated NOAA PSL multivariate ENSO product combining oceanic and atmospheric information. It represents overlapping two-month seasons, identified by their ending month. The latest value is October 2026, corresponding to September–October 2026. The Pearson correlation with S34.8 is 0.854 (n = 201).
+MEI.v2 is the dedicated NOAA PSL multivariate ENSO product combining oceanic and atmospheric information. It represents overlapping two-month seasons, identified by their ending month. The latest value is November 2026, corresponding to October–November 2026. The Pearson correlation with S34.8 is 0.855 (n = 202).
 
-![Comparison between the SSS-based indicator and NOAA PSL MEI.v2 (overlapping two-month seasons).](assets/figures/latest/sss_meiv2_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA PSL MEI.v2, through September–October 2026."}
+![Comparison between the SSS-based indicator and NOAA PSL MEI.v2 (overlapping two-month seasons).](assets/figures/latest/sss_meiv2_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA PSL MEI.v2, through October–November 2026."}
 
 ## HadISST Niño-3.4
 
-This NOAA PSL HadISST Niño-3.4 index measures SST anomalies in the central-eastern equatorial Pacific relative to 1981–2010. The latest observation is September 2026. The Pearson correlation with S34.8 is 0.832 (n = 200).
+This NOAA PSL HadISST Niño-3.4 index measures SST anomalies in the central-eastern equatorial Pacific relative to 1981–2010. The latest observation is October 2026. The Pearson correlation with S34.8 is 0.841 (n = 201).
 
-![Comparison between the SSS-based indicator and NOAA PSL HadISST Niño-3.4 SST anomalies (1981–2010).](assets/figures/latest/sss_nino34_hadisst_1981_2010_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA PSL HadISST Niño-3.4 SST anomalies relative to 1981–2010, through September 2026."}
+![Comparison between the SSS-based indicator and NOAA PSL HadISST Niño-3.4 SST anomalies (1981–2010).](assets/figures/latest/sss_nino34_hadisst_1981_2010_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA PSL HadISST Niño-3.4 SST anomalies relative to 1981–2010, through October 2026."}
 
-**Data availability note:** the HadISST Niño-3.4 comparison extends through September 2026. MEI.v2 extends through October 2026 (the September–October season), and monthly relative Niño-3.4 extends through October 2026. The C3S Niño-3.4 comparison also extends through 1 October 2026, with the latest SST estimate provisional. Dates identify the first day of the represented month or the MEI.v2 ending month.
+**Data availability note:** the HadISST Niño-3.4 comparison extends through October 2026. MEI.v2 extends through November 2026 (the October–November season), and monthly relative Niño-3.4 extends through November 2026. The C3S Niño-3.4 comparison also extends through 1 November 2026, with the latest SST estimate provisional. For NOAA products, dates identify the first day of the represented month or the MEI.v2 ending month.
 
 ### C3S Niño-3.4
 
 
 This comparison uses a Niño 3.4 SST index derived directly from the **Copernicus Climate Change Service (C3S) SST dataset**, using a fixed 1991–2020 climatology to compute the anomaly.
 
-The C3S-derived index provides a complementary SST-based reference for the SSS-based S34.8 indicator. This comparison uses twice-monthly sampling on the 1st and 15th and extends through 1 October 2026. The latest October SST estimate is provisional. The Pearson correlation with S34.8 is 0.844 (n = 402).
+The C3S-derived index provides a complementary SST-based reference for the SSS-based S34.8 indicator. This comparison uses twice-monthly sampling on the 1st and 15th and extends through 1 November 2026. The latest November SST estimate is provisional. The Pearson correlation with S34.8 is 0.852 (n = 404).
 
-![Comparison between the SSS-based indicator and the C3S-derived Niño-3.4 SST index (1991–2020 climatology; twice-monthly sampling).](assets/figures/latest/sss_c3s_nino34_1st15th_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based S34.8 indicator and C3S Niño-3.4 SST anomalies relative to 1991–2020, sampled on the 1st and 15th through 1 October 2026; the latest October estimate is provisional."}
+![Comparison between the SSS-based indicator and the C3S-derived Niño-3.4 SST index (1991–2020 climatology; twice-monthly sampling).](assets/figures/latest/sss_c3s_nino34_1st15th_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based S34.8 indicator and C3S Niño-3.4 SST anomalies relative to 1991–2020, sampled on the 1st and 15th through 1 November 2026; the latest November estimate is provisional."}
 
 ## Monthly relative Niño-3.4 (ERSSTv6, 1991–2020)
 
-This NOAA CPC monthly relative Niño-3.4 product uses ERSSTv6 and a 1991–2020 reference period to account for the broader tropical warming background. These are individual monthly values, not a three-month running mean. The latest observation is October 2026. The Pearson correlation with S34.8 is 0.851 (n = 201).
+This NOAA CPC monthly relative Niño-3.4 product uses ERSSTv6 and a 1991–2020 reference period to account for the broader tropical warming background. These are individual monthly values, not a three-month running mean. The latest observation is November 2026. The Pearson correlation with S34.8 is 0.850 (n = 202).
 
-![Comparison between the SSS-based indicator and Monthly relative Niño-3.4 (ERSSTv6, 1991–2020).](assets/figures/latest/sss_relative_nino34_monthly_ersstv6_1991_2020_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA CPC monthly relative Niño-3.4 (ERSSTv6, 1991–2020), using individual monthly values through October 2026."}
+![Comparison between the SSS-based indicator and Monthly relative Niño-3.4 (ERSSTv6, 1991–2020).](assets/figures/latest/sss_relative_nino34_monthly_ersstv6_1991_2020_s34-8_latest.png?v={{< var asset_version >}}){fig-alt="Comparison between the SSS-based ENSO indicator and NOAA CPC monthly relative Niño-3.4 (ERSSTv6, 1991–2020), using individual monthly values through November 2026."}
 
 # Additional diagnostics
 
@@ -133,13 +137,13 @@ A general-audience ESA web story presents the broader context of SMOS sea surfac
 # References
 
 - Qu, T., & Yu, J.-Y. (2014). *ENSO indices from sea surface salinity observed by Aquarius and Argo*. Journal of Oceanography, 70, 367–375. DOI: 10.1007/s10872-014-0238-4.
-- MEI.v2: NOAA Physical Sciences Laboratory, <https://psl.noaa.gov/enso/mei/data/meiv2.data>
-- HadISST Niño-3.4 (1981–2010): NOAA Physical Sciences Laboratory, <https://psl.noaa.gov/data/timeseries/month/data/nino34.long.anom.data>
-- Monthly relative Niño-3.4 (ERSSTv6, 1991–2020): NOAA Climate Prediction Center, <https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt>
-- C3S SST: *Combined sea surface and sea ice surface temperature data derived from satellite observations*, <https://cds.climate.copernicus.eu/datasets/satellite-ist-sst-global?tab=overview>
+- MEI.v2: NOAA Physical Sciences Laboratory, [MEI.v2 data](https://psl.noaa.gov/enso/mei/data/meiv2.data)
+- HadISST Niño-3.4 (1981–2010): NOAA Physical Sciences Laboratory, [HadISST Niño-3.4 data](https://psl.noaa.gov/data/timeseries/month/data/nino34.long.anom.data)
+- Monthly relative Niño-3.4 (ERSSTv6, 1991–2020): NOAA Climate Prediction Center, [Monthly relative Niño-3.4 data](https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt)
+- C3S SST: *Combined sea surface and sea ice surface temperature data derived from satellite observations*, [C3S SST dataset](https://cds.climate.copernicus.eu/datasets/satellite-ist-sst-global?tab=overview)
 - CCI+SSS: ESA Climate Change Initiative Sea Surface Salinity project.
 - C3S: Copernicus Climate Change Service.
-- C3S seasonal forecasts, <https://climate.copernicus.eu/seasonal-forecasts>
+- [C3S seasonal forecasts](https://climate.copernicus.eu/seasonal-forecasts)
 
 # Credits
 

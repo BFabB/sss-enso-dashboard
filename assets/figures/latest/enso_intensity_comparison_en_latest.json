@@ -1,0 +1,113 @@
+{
+  "events": [
+    1982,
+    1997,
+    2015,
+    2023,
+    2026
+  ],
+  "target_date": null,
+  "latest_common_observation": "2026-11-01",
+  "event_window_end": "2027-06-01",
+  "latest_observation": "2026-11-01",
+  "inputs": {
+    "absolute": {
+      "path": "/proju/smos/fbonjean/C3S/indices/.noaa-snapshots/nino34_absolute_monthly/20261218T135529102025Z-6b2b2034/data.csv",
+      "sha256": "d00ed7cf6b0e4413b2fb1560cf8134c88b40f5e9adb089d8ae7aef6beaf31581",
+      "provenance": {
+        "allow_regression": false,
+        "dataset_version": "ERSSTv6",
+        "duplicate_policy": "reject",
+        "filename": "nino34_absolute_monthly_ersstv6.csv",
+        "first_valid_date": "1949-12-01",
+        "label": "Monthly absolute Ni\u00f1o-3.4 SST (ERSSTv6)",
+        "latest_valid_date": "2026-11-01",
+        "legacy_filename": null,
+        "missing_policy": "omit explicit missing sentinels; reject invalid values",
+        "missing_values": [
+          -99.0,
+          -999.0,
+          -9999.0
+        ],
+        "normalized_sha256": "d00ed7cf6b0e4413b2fb1560cf8134c88b40f5e9adb089d8ae7aef6beaf31581",
+        "output": "/proju/smos/fbonjean/C3S/indices/nino34_absolute_monthly_ersstv6.csv",
+        "parser": "year_month_sst",
+        "product_id": "nino34_absolute_monthly",
+        "provider": "NOAA CPC",
+        "raw_path": "/proju/smos/fbonjean/C3S/indices/noaa_raw/nino34_absolute_monthly/20261218T135529102025Z-6b2b2034.txt",
+        "raw_sha256": "6d07d63d9d621906f4ec5e8fc72af354d80b4c331ae8cc6da7f0719e253c6da0",
+        "reference_period": "absolute SST; derive fixed 1991-2020 climatology downstream",
+        "retrieved_at": "2026-12-18T13:55:29.102025+00:00",
+        "schema_version": 1,
+        "source_format": "year_month_sst",
+        "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/detrend.nino34.ascii.txt",
+        "temporal_support": "individual monthly mean",
+        "timestamp_convention": "first of represented calendar month",
+        "units": "degC",
+        "valid_count": 924
+      },
+      "latest_month": "2026-11-01"
+    },
+    "relative": {
+      "path": "/proju/smos/fbonjean/C3S/indices/.noaa-snapshots/relative_nino34_monthly/20261218T135528328061Z-6e6cfbde/data.csv",
+      "sha256": "fe887a78c2e756ada2f780ed8e7a33a21ea7c5f52e315c08cb14d616b37204d4",
+      "provenance": {
+        "allow_regression": false,
+        "dataset_version": "ERSSTv6",
+        "duplicate_policy": "reject",
+        "filename": "relative_nino34_monthly_ersstv6_1991_2020.csv",
+        "first_valid_date": "1949-12-01",
+        "label": "Monthly relative Ni\u00f1o-3.4 (ERSSTv6; 1991\u20132020)",
+        "latest_valid_date": "2026-11-01",
+        "legacy_filename": "roni.csv",
+        "missing_policy": "omit explicit missing sentinels; reject invalid values",
+        "missing_values": [
+          -99.0,
+          -999.0,
+          -9999.0
+        ],
+        "normalized_sha256": "fe887a78c2e756ada2f780ed8e7a33a21ea7c5f52e315c08cb14d616b37204d4",
+        "output": "/proju/smos/fbonjean/C3S/indices/relative_nino34_monthly_ersstv6_1991_2020.csv",
+        "parser": "year_month_anomaly",
+        "product_id": "relative_nino34_monthly",
+        "provider": "NOAA CPC",
+        "raw_path": "/proju/smos/fbonjean/C3S/indices/noaa_raw/relative_nino34_monthly/20261218T135528328061Z-6e6cfbde.txt",
+        "raw_sha256": "725a721fc9e5913672f4adfd1c140d4c5a92a5350aae9e42a7c241fffb45f39a",
+        "reference_period": "1991-2020",
+        "retrieved_at": "2026-12-18T13:55:28.328061+00:00",
+        "schema_version": 1,
+        "source_format": "year_month_anomaly",
+        "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt",
+        "temporal_support": "individual monthly value; no three-month mean",
+        "timestamp_convention": "first of represented calendar month",
+        "units": "degC",
+        "valid_count": 924
+      },
+      "latest_month": "2026-11-01"
+    }
+  },
+  "climatology_1991_2020": {
+    "1": 26.60666666666667,
+    "2": 26.799666666666667,
+    "3": 27.312,
+    "4": 27.903666666666666,
+    "5": 27.983,
+    "6": 27.758,
+    "7": 27.313333333333333,
+    "8": 26.90533333333333,
+    "9": 26.741,
+    "10": 26.755333333333333,
+    "11": 26.768666666666665,
+    "12": 26.624000000000002
+  },
+  "latest_values_c": {
+    "absolute_sst": 29.53,
+    "anomaly_1991_2020": 2.7613333333333365,
+    "relative_nino34": 2.09
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7"
+  }
+}

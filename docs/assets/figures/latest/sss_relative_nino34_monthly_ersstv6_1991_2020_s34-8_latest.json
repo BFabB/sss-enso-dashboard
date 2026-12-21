@@ -1,9 +1,9 @@
 {
   "full_statistics": {
-    "correlation": 0.850591764141751,
-    "count": 201
+    "correlation": 0.8503171192066385,
+    "count": 202
   },
-  "matched_end": "2026-10-01",
+  "matched_end": "2026-11-01",
   "matched_start": "2010-02-01",
   "matching": "exact timestamps only; no interpolation, shifting or averaging",
   "product": {
@@ -14,7 +14,7 @@
       "filename": "relative_nino34_monthly_ersstv6_1991_2020.csv",
       "first_valid_date": "1949-12-01",
       "label": "Monthly relative Ni\u00f1o-3.4 (ERSSTv6; 1991\u20132020)",
-      "latest_valid_date": "2026-10-01",
+      "latest_valid_date": "2026-11-01",
       "legacy_filename": "roni.csv",
       "missing_policy": "omit explicit missing sentinels; reject invalid values",
       "missing_values": [
@@ -22,22 +22,22 @@
         -999.0,
         -9999.0
       ],
-      "normalized_sha256": "234201d3dfeca9759836c9d596b3f98386803760bf016517aebdf54577161cc4",
+      "normalized_sha256": "fe887a78c2e756ada2f780ed8e7a33a21ea7c5f52e315c08cb14d616b37204d4",
       "output": "/proju/smos/fbonjean/C3S/indices/relative_nino34_monthly_ersstv6_1991_2020.csv",
       "parser": "year_month_anomaly",
       "product_id": "relative_nino34_monthly",
       "provider": "NOAA CPC",
-      "raw_path": "/proju/smos/fbonjean/C3S/indices/noaa_raw/relative_nino34_monthly/20261117T165500742562Z-43ae52be.txt",
-      "raw_sha256": "d7b49092058959769d461ea52e48dfec809dcb462130b75f8759b4d4dc242c5e",
+      "raw_path": "/proju/smos/fbonjean/C3S/indices/noaa_raw/relative_nino34_monthly/20261218T135528328061Z-6e6cfbde.txt",
+      "raw_sha256": "725a721fc9e5913672f4adfd1c140d4c5a92a5350aae9e42a7c241fffb45f39a",
       "reference_period": "1991-2020",
-      "retrieved_at": "2026-11-17T16:55:00.742562+00:00",
+      "retrieved_at": "2026-12-18T13:55:28.328061+00:00",
       "schema_version": 1,
       "source_format": "year_month_anomaly",
       "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt",
       "temporal_support": "individual monthly value; no three-month mean",
       "timestamp_convention": "first of represented calendar month",
       "units": "degC",
-      "valid_count": 923
+      "valid_count": 924
     },
     "registry": {
       "dataset_version": "ERSSTv6",
@@ -60,11 +60,11 @@
     }
   },
   "recent_statistics": {
-    "correlation": 0.850591764141751,
-    "count": 201
+    "correlation": 0.8503171192066385,
+    "count": 202
   },
-  "reference_file": "/proju/smos/fbonjean/C3S/indices/.noaa-snapshots/relative_nino34_monthly/20261117T165500742562Z-43ae52be/data.csv",
+  "reference_file": "/proju/smos/fbonjean/C3S/indices/.noaa-snapshots/relative_nino34_monthly/20261218T135528328061Z-6e6cfbde/data.csv",
   "reference_identity": "relative_nino34_monthly_ersstv6_1991_2020",
   "reference_label": "Monthly relative Ni\u00f1o-3.4 (ERSSTv6) (\u00b0C)",
-  "sss_end": "2026-10-01"
+  "sss_end": "2026-11-01"
 }

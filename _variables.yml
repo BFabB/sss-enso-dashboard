@@ -1,4 +1,5 @@
-latest_sss_data: "11 October 2026"
-page_update: "November 2026"
-latest_sss_month: "October 2026"
-asset_version: "20261215-1"
+# Final raw SSS observation date, when verified separately from the nominal date.
+latest_sss_data: "November 2026"
+page_update: "December 2026"
+latest_sss_month: "November 2026"
+asset_version: "20261221-1"

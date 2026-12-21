@@ -6,8 +6,9 @@ This page records monthly updates of the SSS-based ENSO demonstrator.
 
 | Page update | Latest SSS month | Main change |
 |---|---:|---|
-| 16 December 2026 | {{< var latest_sss_month >}} | **[SST–SSS Perspective extension](sst-sss.qmd)** — Four figures complement the S34.8 dashboard with thermal and freshwater perspectives on ENSO variability. They compare historical El Niño intensity using NOAA ERSSTv6, map the equatorial 28.5°C SST and 34.8-pss SSS boundaries, trace their historical evolution and compare their trajectories across selected El Niño periods. |
-| {{< var page_update >}} | {{< var latest_sss_month >}} | Updated dashboard animations, salinity-based ENSO indicator, and comparison figures. |
+| December 2026 | November 2026 | Updated S34.8 through 1 November, the four ENSO reference comparisons and the SST–SSS Perspective figures. The latest longitude estimate is more uncertain because the equatorial crossing is ambiguous. |
+| 16 December 2026 | October 2026 | **[SST–SSS Perspective extension](sst-sss.qmd)** — Four figures complement the S34.8 dashboard with thermal and freshwater perspectives on ENSO variability. They compare historical El Niño intensity using NOAA ERSSTv6, map the equatorial 28.5°C SST and 34.8-pss SSS boundaries, trace their historical evolution and compare their trajectories across selected El Niño periods. |
+| November 2026 | October 2026 | Updated dashboard animations, salinity-based ENSO indicator, and comparison figures. |
 
 ## Planned monthly update content
 
